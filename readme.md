@@ -98,4 +98,5 @@ NoteNest provides a responsive experience across mobile, tablet, and desktop dev
 ### Edit-Note Page
 <img width="340" height="736" alt="edit note page" src="https://github.com/user-attachments/assets/3df480f0-80fc-41b5-88ed-d65f8d5548b4" />
 
+
 **Developed as part of the SWYNEX Full Stack Developer Internship.**
