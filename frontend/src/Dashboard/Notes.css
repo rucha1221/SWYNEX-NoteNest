@@ -1,0 +1,221 @@
+body{
+    background-color: #F9F9FE;
+}
+
+.search-box {
+    width: 350px;
+}
+
+.search-box .MuiOutlinedInput-root {
+    border-radius: 30px;
+    background-color: #fff;
+    font-size: 16px;
+}
+
+.search-box .MuiOutlinedInput-notchedOutline {
+    border-color: #d1ccdc;
+}
+
+.search-box .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+    border-color: #7651D6;
+}
+
+.search-box .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: #7651D6;
+}
+
+.search-box .MuiSvgIcon-root {
+    color: #77758b;
+}
+
+.search-box .MuiInputAdornment-root {
+    display: flex;
+    align-items: center;
+    visibility: visible;
+}
+
+.search-box .MuiSvgIcon-root {
+    color: #7651D6;
+    font-size: 24px;
+}
+
+.notes-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 15px 30px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .notes-main {
+        margin: 15px 20px;
+        gap: 12px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .notes-main {
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 15px;
+        gap: 15px;
+    }
+
+    .notes-main .search-box {
+        width: 100%;
+    }
+}
+
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    padding: 10px 20px;
+}
+
+.note-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 180px;
+    box-sizing: border-box;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #eeeaf5;
+    border-left: 4px solid #7651D6;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(40, 25, 80, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.note-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(40, 25, 80, 0.10);
+}
+
+.note-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.note-header h3 {
+    color: #171638;
+    font-size: 18px;
+    margin: 0;
+}
+
+.note-card p {
+    color: #77758b;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 12px 0 20px;
+}
+
+.note-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #77758b;
+    font-size: 14px;
+}
+
+.note-actions {
+    display: flex;
+    gap: 14px;
+}
+
+.note-actions button {
+    border: none;
+    background: none;
+    color: #7651D6;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.note-actions button:hover {
+    color: #6240BD;
+}
+
+/* Smaller desktops and laptops */
+@media (max-width: 1200px) {
+    .notes-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+    .notes-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .notes-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.create-note-box {
+    width: 100%;
+    min-height: 180px;
+    box-sizing: border-box;
+    border: 2px dashed #c8b8ef;
+    border-radius: 12px;
+    background-color: #fcfbff;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.create-note-box:hover {
+    background-color: #f1edfc;
+    border-color: #7651D6;
+    transform: translateY(-4px);
+}
+
+.add-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #efeafe;
+    color: #7651D6;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.add-icon .MuiSvgIcon-root {
+    font-size: 28px;
+}
+
+.create-note-box h3 {
+    color: #171638;
+    font-size: 20px;
+    margin: 14px 0 5px;
+}
+
+.create-note-box p {
+    color: #88849a;
+    font-size: 16px;
+    margin: 0;
+}
+
+.note-preview {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}

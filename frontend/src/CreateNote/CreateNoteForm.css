@@ -1,0 +1,36 @@
+.create-icon{
+    color: #7651D6;
+    font-size: 28px !important;
+}
+
+.create-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.create-form {
+    width: 100%;
+    max-width: 500px;
+    padding: 60px 30px;
+    background-color: #ffffff;
+    border: 1px solid #eeeaf5;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(40, 25, 80, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.title{
+    text-align: center;
+    margin-top: 40px;
+}

@@ -1,0 +1,17 @@
+.footer-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color: #646284;
+    margin-top: 35px;
+    font-size: 20px;
+}
+
+.footer-text::before,
+.footer-text::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #dcd6ed;
+}

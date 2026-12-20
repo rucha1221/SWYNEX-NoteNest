@@ -1,0 +1,165 @@
+.view-container {
+    width: 85%;
+    max-width: 1000px;
+    min-height: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    box-sizing: border-box;
+
+    background-color: #fff;
+    border: 1px solid #eeeaf5;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(40, 25, 80, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Title bar */
+.title-bar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eeeaf5;
+}
+
+.book-icon {
+    color: #7651D6;
+    font-size: 30px !important;
+}
+
+.title-bar h1 {
+    color: #171638;
+    font-size: 25px;
+    font-weight: 600;
+    margin: 0;
+    flex: 1;
+}
+
+.edit-icon {
+    color: #7651D6;
+    font-size: 23px !important;
+    cursor: pointer;
+}
+
+.delete-icon {
+    color: #e05252;
+    font-size: 23px !important;
+    cursor: pointer;
+}
+
+.edit-icon:hover,
+.delete-icon:hover {
+    transform: scale(1.15);
+}
+
+/* Content section */
+.content {
+    background-color: #faf9ff;
+    border: 1px solid #e8e1fa;
+    border-radius: 12px;
+    padding: 20px 25px;
+}
+
+.content h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #7651D6;
+    font-size: 22px;
+    margin: 0 0 20px;
+}
+
+.content p {
+    color: #35334f;
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 10px 0;
+}
+
+/* Date panel */
+.date-panel {
+    border-top: 1px solid #eeeaf5;
+    padding: 15px 5px;
+}
+
+.date-panel h4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #7651D6;
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.date-panel p {
+    color: #55516f;
+    font-size: 17px;
+    margin: 0 0 0 32px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .view-container {
+        width: 92%;
+        padding: 25px;
+        margin: 30px auto;
+    }
+
+    .title-bar h1 {
+        font-size: 22px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .view-container {
+        width: 94%;
+        min-height: auto;
+        margin: 20px auto;
+        padding: 18px;
+        gap: 20px;
+        border-radius: 12px;
+    }
+
+    .title-bar {
+        gap: 10px;
+        padding-bottom: 15px;
+    }
+
+    .title-bar h1 {
+        font-size: 18px;
+    }
+
+    .book-icon {
+        font-size: 23px !important;
+    }
+
+    .edit-icon,
+    .delete-icon {
+        font-size: 20px !important;
+    }
+
+    .content {
+        padding: 16px;
+    }
+
+    .content h1 {
+        font-size: 18px;
+    }
+
+    .content p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .date-panel h4 {
+        font-size: 14px;
+    }
+
+    .date-panel p {
+        font-size: 13px;
+    }
+}

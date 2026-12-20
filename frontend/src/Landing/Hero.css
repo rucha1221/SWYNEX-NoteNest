@@ -1,0 +1,97 @@
+
+/* Hero section layout */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px;
+    gap: 40px;
+}
+
+/* Left side */
+.leftSide {
+    flex: 1;
+}
+
+/* Small pill */
+.pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #efeafe;
+    border-radius: 20px;
+    padding: 5px 12px;
+}
+
+.pill h4 {
+    color: #6240BD;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Main heading */
+.leftSide h1 {
+    font-size: 3.2rem;
+    line-height: 1.25;
+    color: #171638;
+    margin: 25px 0;
+}
+
+.pill-part {
+    color: #6240BD;
+}
+
+/* Description */
+.light-text {
+    color: #646284;
+    font-size: 1.15rem;
+    font-weight: 400;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+/* Get Started button */
+.start-btn {
+    background-color: #7651D6 !important;
+    color: white !important;
+    text-transform: none !important;
+    border-radius: 20px !important;
+    font-size: 1rem !important;
+    padding: 10px 28px !important;
+}
+
+.start-btn:hover {
+    background-color: #6240BD !important;
+}
+
+/* Right side illustration */
+.rightside {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rightside img {
+    width: 120%;
+    max-width: 680px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .leftSide h1 {
+        font-size: 2.3rem;
+    }
+
+    .rightside img {
+        max-width: 100%;
+    }
+}
