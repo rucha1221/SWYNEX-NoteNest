@@ -1,11 +1,11 @@
-import Landing from './Landing/Landing'
+import Landing from './Landing/Landing.jsx'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import Signup from './Signup/signup'
-import Login from './Login/login'
-import Dashboard from './Dashboard/Dashboard'
-import CreateNote from './CreateNote/CreateNote'
-import EditNote from './EditNote/EditNote'
-import ViewNote from './ViewNote/ViewNote'
+import Signup from './Signup/Signup.jsx'
+import Login from './Login/Login.jsx'
+import Dashboard from './Dashboard/Dashboard.jsx'
+import CreateNote from './CreateNote/CreateNote.jsx'
+import EditNote from './EditNote/EditNote.jsx'
+import ViewNote from './ViewNote/ViewNote.jsx'
 import ProtectedRoute from "./ProtectedRoute.jsx";
 
 function App() {
