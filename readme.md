@@ -14,6 +14,10 @@ NoteNest is a full-stack personal notes management application built using the M
 - **Loading States:** Display loading indicators during asynchronous operations.
 - **MVC Architecture:** Follows the Model-View-Controller pattern with separate models, controllers, and a React-based presentation layer for better code organization and maintainability.
 
+## Live Demo
+
+**NoteNest:** [View Live Website](https://notenest-49aj.onrender.com)
+
 ## Tech Stack
 
 **Frontend:**
