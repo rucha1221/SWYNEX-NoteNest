@@ -65,21 +65,21 @@ export default function SignupForm() {
             </p>
 
             <div className="signup-container">
-                <Box component="form" className="signup-form" onSubmit={handleSubmit}>
+                <Box component="form" className="signup-form" onSubmit={handleSubmit} autoComplete="off">
 
                     <div className="form-group">
                         <label>Email</label>
-                        <TextField placeholder="Enter your email" type="email" fullWidth size="small" name="email" value={formData.email} onChange={handleChange} required />
+                        <TextField placeholder="Enter your email" type="email" fullWidth size="small" name="email" value={formData.email} onChange={handleChange} autoComplete="off" required />
                     </div>
 
                     <div className="form-group">
                         <label>Username</label>
-                        <TextField placeholder="Enter your username" fullWidth size="small" name="username" value={formData.username} onChange={handleChange} required />
+                        <TextField placeholder="Enter your username" fullWidth size="small" name="username" value={formData.username} onChange={handleChange} autoComplete="off" required />
                     </div>
 
                     <div className="form-group">
                         <label>Password</label>
-                        <TextField placeholder="Create a password" type="password" name="password" value={formData.password} onChange={handleChange} fullWidth size="small" required />
+                        <TextField placeholder="Create a password" type="password" name="password" value={formData.password} onChange={handleChange} fullWidth size="small" autoComplete="new-password" required />
                     </div>
 
                     <Button variant="contained" disabled={loading} type="submit" className="signup-btn" fullWidth style={{ marginTop: "10px" }}>

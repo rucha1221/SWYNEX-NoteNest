@@ -58,16 +58,16 @@ export default function LoginForm() {
             <h1 className="signup-title" style={{ marginTop: "60px" }}>Login</h1>
 
             <div className="signup-container" style={{ marginTop: "30px" }}>
-                <Box component="form" className="signup-form" onSubmit={handleSubmit}>
+                <Box component="form" className="signup-form" onSubmit={handleSubmit} autoComplete="off">
 
                     <div className="form-group">
                         <label>Username</label>
-                        <TextField placeholder="Enter your username" fullWidth size="small" name="username" value={formData.username} onChange={handleChange} required />
+                        <TextField placeholder="Enter your username" fullWidth size="small" autoComplete="off" name="username" value={formData.username} onChange={handleChange} required />
                     </div>
 
                     <div className="form-group">
                         <label>Password</label>
-                        <TextField placeholder="Enter your password" type="password" fullWidth name="password" value={formData.password} onChange={handleChange} size="small" required />
+                        <TextField placeholder="Enter your password" type="password" autoComplete="new-password" fullWidth name="password" value={formData.password} onChange={handleChange} size="small" required />
                     </div>
 
                     <Button variant="contained" type="submit" disabled={loading} className="signup-btn" fullWidth style={{ marginTop: "10px" }}>
