@@ -18,7 +18,7 @@ export default function ViewPage() {
         const fetchNote = async () => {
             try {
                 const result = await axios.get(
-                    `http://localhost:8080/notes/${id}`,
+                    `${import.meta.env.VITE_API_URL}/notes/${id}`,
                     {
                         withCredentials: true
                     }
@@ -50,7 +50,7 @@ export default function ViewPage() {
         if (confirmDelete) {
             try {
                 const result = await axios.delete(
-                    `http://localhost:8080/notes/${id}`,
+                    `${import.meta.env.VITE_API_URL}/notes/${id}`,
                     {
                         withCredentials: true
                     }

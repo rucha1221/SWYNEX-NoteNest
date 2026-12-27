@@ -1,14 +1,14 @@
-if(process.env.NODE_ENV != "production"){
+if (process.env.NODE_ENV != "production") {
     require("dotenv").config();
 }
 
 const express = require("express");
 const app = express();
-const port = 8080;
+const PORT = process.env.PORT || 3000;
 const mongoose = require("mongoose");
 const url = process.env.URL;
 const path = require("path");
-const {MongoStore} = require("connect-mongo"); 
+const { MongoStore } = require("connect-mongo");
 const session = require("express-session");
 const passport = require("passport");
 const LocalStrategy = require("passport-local");
@@ -18,14 +18,16 @@ const NoteRoute = require("./routes/noteRoute.js");
 const flash = require("connect-flash");
 const cors = require("cors");
 
-main().then(()=>{
+main().then(() => {
     console.log("Database Connection Established");
 })
-.catch(err => console.log(err));
+    .catch(err => console.log(err));
 
-async function main(){
+async function main() {
     await mongoose.connect(url);
 }
+
+app.set("trust proxy", 1);
 
 const store = MongoStore.create({
     mongoUrl: url,
@@ -48,14 +50,15 @@ const sessionOptions = {
         expires: Date.now() + 7 * 24 * 60 * 60 * 1000,
         maxAge: 7 * 24 * 60 * 60 * 1000,
         httpOnly: true,
+        secure: process.env.NODE_ENV === "production",
+        sameSite: process.env.NODE_ENV === "production" ? "none" : "lax"
     }
 };
 
-
-app.use(express.urlencoded({extended: true}));
+app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 app.use(cors({
-    origin: "http://localhost:5173",
+    origin: process.env.FRONTEND_URL,
     credentials: true
 }));
 
@@ -72,10 +75,10 @@ passport.deserializeUser(User.deserializeUser());
 app.use("/", AuthRoute);
 app.use("/", NoteRoute);
 
-app.get("/", (req, res)=>{
+app.get("/", (req, res) => {
     res.send("Hello World!");
 })
 
-app.listen(port, ()=>{
-    console.log(`App is listening on port ${port}`);
+app.listen(PORT, () => {
+    console.log(`App is listening on port ${PORT}`);
 })

@@ -28,7 +28,7 @@ export default function LoginForm() {
             setLoading(true);
 
             const result = await axios.post(
-                "http://localhost:8080/login",
+                `${import.meta.env.VITE_API_URL}/login`,
                 formData,
                 {
                     withCredentials: true

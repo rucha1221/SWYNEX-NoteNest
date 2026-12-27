@@ -21,7 +21,7 @@ export default function EditNoteForm() {
         const fetchData = async () =>{
             try{
                 const result = await axios.get(
-                    `http://localhost:8080/notes/${id}`,
+                    `${import.meta.env.VITE_API_URL}/notes/${id}`,
                     {
                         withCredentials: true
                     }
@@ -54,7 +54,7 @@ export default function EditNoteForm() {
             setLoading(true);
 
             const result = await axios.put(
-                `http://localhost:8080/notes/${id}`,
+                `${import.meta.env.VITE_API_URL}/notes/${id}`,
                 formData,
                 {
                     withCredentials: true

@@ -28,7 +28,7 @@ export default function CreateNoteForm() {
             setLoading(true);
 
             const result = await axios.post(
-                "http://localhost:8080/notes",
+                `${import.meta.env.VITE_API_URL}/notes`,
                 formData,
                 {
                     withCredentials: true

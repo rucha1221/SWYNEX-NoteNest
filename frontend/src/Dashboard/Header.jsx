@@ -11,7 +11,7 @@ export default function Header() {
     const handleLogout = async () =>{
         try{
             const result = await axios.post(
-                "http://localhost:8080/logout",
+                `${import.meta.env.VITE_API_URL}/logout`,
                 {},
                 {
                     withCredentials: true

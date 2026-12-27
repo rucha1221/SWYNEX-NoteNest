@@ -19,7 +19,7 @@ export default function Notes() {
         const fetchNotes = async () => {
             try {
                 const result = await axios.get(
-                    "http://localhost:8080/notes",
+                    `${import.meta.env.VITE_API_URL}/notes`,
                     {
                         withCredentials: true
                     }
@@ -61,7 +61,7 @@ export default function Notes() {
         if (confirmDelete) {
             try {
                 await axios.delete(
-                    `http://localhost:8080/notes/${id}`,
+                    `${import.meta.env.VITE_API_URL}/notes/${id}`,
                     {
                         withCredentials: true
                     }
@@ -81,7 +81,7 @@ export default function Notes() {
     const handleSearch = async () => {
         try {
             const result = await axios.get(
-                `http://localhost:8080/notes?title=${encodeURIComponent(input)}`,
+                `${import.meta.env.VITE_API_URL}/notes?title=${encodeURIComponent(input)}`,
                 {
                     withCredentials: true
                 }
@@ -100,7 +100,7 @@ export default function Notes() {
         setInput("");
 
         const result = await axios.get(
-            "http://localhost:8080/notes",
+            `${import.meta.env.VITE_API_URL}/notes`,
             { withCredentials: true }
         );
 

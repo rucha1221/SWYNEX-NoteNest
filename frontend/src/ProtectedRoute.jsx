@@ -7,7 +7,7 @@ export default function ProtectedRoute({ children }) {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        axios.get("http://localhost:8080/check-auth", {
+        axios.get(`${import.meta.env.VITE_API_URL}/check-auth`, {
             withCredentials: true
         })
         .then(() => {
