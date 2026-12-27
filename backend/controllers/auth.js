@@ -85,3 +85,11 @@ module.exports.postLogout = (req, res, next) => {
         res.status(200).json({ message: "Logged out Successfully" });
     });
 }
+
+module.exports.checkAuth = (req, res) => {
+    if (req.isAuthenticated()) {
+        return res.status(200).json({ isAuthenticated: true });
+    }
+
+    res.status(401).json({ isAuthenticated: false });
+}

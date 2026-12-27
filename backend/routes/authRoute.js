@@ -15,13 +15,6 @@ router.post("/login", authController.postLogin);
 
 router.post("/logout", authController.postLogout);
 
-router.get("/check-auth", (req, res) => {
-    if (req.isAuthenticated()) {
-        return res.status(200).json({ isAuthenticated: true });
-    }
-
-    res.status(401).json({ isAuthenticated: false });
-});
-
+router.get("/check-auth", authController.checkAuth);
 
 module.exports = router;
