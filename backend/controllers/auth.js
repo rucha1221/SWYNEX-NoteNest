@@ -17,7 +17,7 @@ module.exports.postSignup = async (req, res, next) => {
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
         if (!emailRegex.test(email)) {
-            return res.status(400).json({message: "Incorrect email format"});
+            return res.status(400).json({ message: "Incorrect email format" });
         }
 
         const newUser = new User(
@@ -63,12 +63,14 @@ module.exports.postLogin = (req, res, next) => {
         }
 
         req.login(user, (err) => {
-            if (err) {
-                return next(err);
-            }
+            if (err) return next(err);
 
-            res.status(200).json({
-                message: "Logged in successfully"
+            req.session.save((err) => {
+                if (err) return next(err);
+
+                return res.status(200).json({
+                    message: "Logged in successfully"
+                });
             });
         });
 
