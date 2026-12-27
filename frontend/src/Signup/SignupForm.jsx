@@ -37,6 +37,12 @@ export default function SignupForm() {
                 }
             );
 
+            setFormData({
+                email: "",
+                username: "",
+                password: ""
+            });
+
             alert("Account created successfully!");
             navigate("/notes");
         }
@@ -45,7 +51,7 @@ export default function SignupForm() {
 
             alert(err.response?.data?.message || "Signup Failed!");
         }
-        finally{
+        finally {
             setLoading(false);
         }
     }

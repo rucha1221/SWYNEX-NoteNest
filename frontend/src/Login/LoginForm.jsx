@@ -35,6 +35,11 @@ export default function LoginForm() {
                 }
             )
 
+            setFormData({
+                username: "",
+                password: ""
+            });
+
             alert("Logged in successfully!");
             navigate("/notes");
         }
@@ -43,7 +48,7 @@ export default function LoginForm() {
 
             alert(error.response?.data?.message || "Login Failed!")
         }
-        finally{
+        finally {
             setLoading(false);
         }
     }
